@@ -1,4 +1,12 @@
-.idea/
 __pycache__/
+*.py[cod]
+.venv/
 venv/
-*.pyc
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.idea/
+.vscode/
+out/
+*.toml
